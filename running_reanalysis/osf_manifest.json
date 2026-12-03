@@ -1,0 +1,1258 @@
+[
+  {
+    "subject": "sub-01",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-01_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-01_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-01/ses-05/imu/sub-01_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "aeab262641476d30d3bdbe8c284dc95277a198faa38a51cf10410fa6913614f9",
+        "url": "https://osf.io/download/60fe6557317620011537e344/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-01_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-01/ses-05/imu/sub-01_ses-05_task-SSVEP_imu.dat",
+        "sha256": "e7d0bd10a5b5442037490c31cc436675c97cd85a7af4e84aa9b042078d6d353a",
+        "url": "https://osf.io/download/60fe6558317620010b38366b/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-01_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-01/ses-05/imu/sub-01_ses-05_task-SSVEP_events.tsv",
+        "sha256": "5b82e1c62e89c58ee6e9d7c0fd81d33b9131c848b1b2325a0ed5db8232d5b2b4",
+        "url": "https://osf.io/download/60fe65580c4cba0111bc70e9/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-01_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-01/ses-05/imu/sub-01_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "3d1edeae150b6b9781e108040e1ea7316a1e644e601c29d23883e29b38062504",
+        "url": "https://osf.io/download/60fe6559c7a97601119dc2fe/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-01_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-01/ses-05/imu/sub-01_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe6559317620011637ead2/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-01_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-01/ses-05/eeg/sub-01_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "40fb062739399113ca0afb3d75843fefa7443dcacdddaf812c5ad6fe0b22bf88",
+        "url": "https://osf.io/download/60fe656b317620011537e396/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-01_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-01/ses-05/eeg/sub-01_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "90c68b78ae7f25242ce3adb4aa54c94b6666a076d1c4e04d2fb74ffc752b0e8a",
+        "url": "https://osf.io/download/60fe656fc7a97601119dc34a/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-01_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-01/ses-05/eeg/sub-01_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "eff22aa2defe9f32fe16ddcc26e5f4e5c783aa9449ed14d9fd4430552bb1980e",
+        "url": "https://osf.io/download/60fe6570317620011637eb2f/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-01_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-01/ses-05/eeg/sub-01_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "31eeacc63795c48427dbd62425b0f5679cba699a95bd56f5ce56ecdb4d04aebb",
+        "url": "https://osf.io/download/60fe657bc7a97601119dc36b/"
+      },
+      {
+        "name": "sub-01_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-01_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-01/ses-05/eeg/sub-01_ses-05_task-SSVEP_events.tsv",
+        "sha256": "2d82faa0c8be943d7bc6f1bda77f17df0d72e23c463f847fdecab5213d5ca6b6",
+        "url": "https://osf.io/download/60fe657c317620011637eb55/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-02",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-02_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-02_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-02/ses-05/imu/sub-02_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "52e09feb4ced395c79e9a2526d5f36b42799656cad325cf75c95443d5c89d2d0",
+        "url": "https://osf.io/download/60fe6557317620011637eabf/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-02_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-02/ses-05/imu/sub-02_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "522863b21807adb1ef2f55c416ee60eccaea2611f9bc5dcaa437d144a815914a",
+        "url": "https://osf.io/download/60fe6558c7a976010e9dbc32/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-02_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-02/ses-05/imu/sub-02_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/nkyzs/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-02_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-02/ses-05/imu/sub-02_ses-05_task-SSVEP_imu.dat",
+        "sha256": "3c270c6dafb1578acd45d8e0128d6922c1072ef0c556fd7a23edc9d55d07e2e9",
+        "url": "https://osf.io/download/60fe6558317620011537e354/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-02_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-02/ses-05/imu/sub-02_ses-05_task-SSVEP_events.tsv",
+        "sha256": "679b3633eb57dd7b9dc4eec36909284d5275196cfcdb1a1d535f775f6614b2a0",
+        "url": "https://osf.io/download/60fe65590c4cba0114bc6103/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-02_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-02/ses-05/eeg/sub-02_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "5741bd06c42346a0f0935fa09390e82f8cf4d66bf2d8409409ea96e7d9c1f85d",
+        "url": "https://osf.io/download/60fe656a317620011637eb16/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-02_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-02/ses-05/eeg/sub-02_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "a63b05378c4ed1af5950c42473e85624a5407817b84c0d2daa817e1df2105e66",
+        "url": "https://osf.io/download/60fe656d31762001113802da/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-02_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-02/ses-05/eeg/sub-02_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "335f610a800ebafe6861f58b6de96346ce4fbd9fb97e65126043431315052bca",
+        "url": "https://osf.io/download/60fe656e0c4cba0115bc6a49/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-02_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-02/ses-05/eeg/sub-02_ses-05_task-SSVEP_events.tsv",
+        "sha256": "1df9b6ed187c1e76c6298700de3bc1ab9132ca0fb3095ea7eda93927a8b4e091",
+        "url": "https://osf.io/download/60fe65790c4cba0115bc6a80/"
+      },
+      {
+        "name": "sub-02_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-02_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-02/ses-05/eeg/sub-02_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "59c431730b68ee9a73d657584e75802f8d6bf3bcad052dd063ee32ed6c4659e0",
+        "url": "https://osf.io/download/60fe657ac7a97601129dcd16/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-03",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-03_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-03_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-03/ses-05/imu/sub-03_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "bd79bb379f2ba1553ccaf3b275bd3ff62083ca5f186adfe7fd26fbfea0e9548d",
+        "url": "https://osf.io/download/60fe6707c7a976010d9db968/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-03_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-03/ses-05/imu/sub-03_ses-05_task-SSVEP_imu.dat",
+        "sha256": "237a20fa0a3125d64d629753b667b0519f23dea7c7c4f51e96786a66b1a9c9e8",
+        "url": "https://osf.io/download/60fe6709317620011637f274/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-03_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-03/ses-05/imu/sub-03_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "9fe34d547db5fcb71e13042a0b7ec0ec003f6d3be91f19db6d3c6ebbd093a13a",
+        "url": "https://osf.io/download/60fe670a0c4cba0111bc73c2/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-03_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-03/ses-05/imu/sub-03_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe670a3176200111380590/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-03_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-03/ses-05/imu/sub-03_ses-05_task-SSVEP_events.tsv",
+        "sha256": "391220e4a0b86d4c714034da5b5ed6c3fd7fc87947337d3b81b8c8ca28e5a0c5",
+        "url": "https://osf.io/download/60fe670b0c4cba0115bc719b/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-03_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-03/ses-05/eeg/sub-03_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "30a3fb8d7525b78ecdd8eee4faa321639d81806f5ad8e44ad923243a2b7cabcb",
+        "url": "https://osf.io/download/60fe671cc7a976010e9dbf0e/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-03_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-03/ses-05/eeg/sub-03_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "fd3a85fe3e952da9186c33d8911bc40d80f3015bd8e2f43cd5d99b20da1a4690",
+        "url": "https://osf.io/download/60fe671c317620011637f2bb/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-03_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-03/ses-05/eeg/sub-03_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "96e002aae729bb39480c3f99a1c13e0c87cb00e726b1e5b954277ee05ec1218e",
+        "url": "https://osf.io/download/60fe671f0c4cba0110bc6583/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-03_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-03/ses-05/eeg/sub-03_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "287c8d67549870e959a8646748085e2b448913d079e4c696937f4dc2eeb7a6bb",
+        "url": "https://osf.io/download/60fe672b0c4cba0115bc723b/"
+      },
+      {
+        "name": "sub-03_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-03_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-03/ses-05/eeg/sub-03_ses-05_task-SSVEP_events.tsv",
+        "sha256": "ac87d2bb4261f47528dc9c2657b6a9d783c0c0885d0a3a3c3c85b5f88a3991a4",
+        "url": "https://osf.io/download/60fe672b0c4cba0114bc66bf/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-04",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-04_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-04_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-04/ses-05/imu/sub-04_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "b3dd4aba7d786c012cf6df15c6e2676e7ef88296fe1515f5636f750cf8cd097c",
+        "url": "https://osf.io/download/60fe66a20c4cba0114bc651f/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-04_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-04/ses-05/imu/sub-04_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "3cc8578b706a837212f561c276ac933cec3a8858b88cd62ddf0d39752dde869c",
+        "url": "https://osf.io/download/60fe66a3317620011037efed/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-04_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-04/ses-05/imu/sub-04_ses-05_task-SSVEP_events.tsv",
+        "sha256": "479569096efdfc39f1cf9faea6370c9f548b073a6c4ac08f1b871cc09a473ca3",
+        "url": "https://osf.io/download/60fe66a5c7a97601129dd259/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-04_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-04/ses-05/imu/sub-04_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe66a5317620011537e74b/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-04_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-04/ses-05/imu/sub-04_ses-05_task-SSVEP_imu.dat",
+        "sha256": "2e807922a1a8dc1953257de84a2f660c78e0c8f8068b715456b948a615012965",
+        "url": "https://osf.io/download/60fe66a6c7a97601129dd25f/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-04_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-04/ses-05/eeg/sub-04_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "b89302e2540c0c2ff7f16f9ce40419a53cb74a146f79f962d27027c56dd64325",
+        "url": "https://osf.io/download/60fe66b7c7a976010e9dbe94/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-04_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-04/ses-05/eeg/sub-04_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "6e019c7ff773db0d2ee46f21e5e683ba02ab3e3055f7fbd4e825b7230080b523",
+        "url": "https://osf.io/download/60fe66b8317620011637f134/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-04_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-04/ses-05/eeg/sub-04_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "60d9d3aefa13f21aa1b37fdab72027fc74c1c43a8bd406adf2240c1aedae2385",
+        "url": "https://osf.io/download/60fe66b9c7a976010d9db925/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-04_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-04/ses-05/eeg/sub-04_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "287c8d67549870e959a8646748085e2b448913d079e4c696937f4dc2eeb7a6bb",
+        "url": "https://osf.io/download/60fe66c1317620011637f159/"
+      },
+      {
+        "name": "sub-04_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-04_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-04/ses-05/eeg/sub-04_ses-05_task-SSVEP_events.tsv",
+        "sha256": "5c9387790d55f4cf4cd95fd95de20719a00bfc44618d985dbe734901622d0e80",
+        "url": "https://osf.io/download/60fe66c40c4cba0115bc7074/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-05",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-05_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-05_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-05/ses-05/imu/sub-05_ses-05_task-SSVEP_imu.dat",
+        "sha256": "e9453b3c40c97e625425091a099b7024ff7c5412a6b2b42d8815eba837649236",
+        "url": "https://osf.io/download/60fe51ab0c4cba00febc8741/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-05_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-05/ses-05/imu/sub-05_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "ec795fd001889064e5f9788eded5e20648228e7a029efd985160ecd66ba325da",
+        "url": "https://osf.io/download/60fe51aec7a97601039dd9d3/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-05_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-05/ses-05/imu/sub-05_ses-05_task-SSVEP_events.tsv",
+        "sha256": "93efb1085e9c3d3a48f371bb5c02fa0834e7f30724b4a7c68ba40eee6c898c74",
+        "url": "https://osf.io/download/60fe51afc7a97601039dd9d7/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-05_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-05/ses-05/imu/sub-05_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "100225f5ec54d4f2d23220cfc5dd3175ba4f6a3eb7a9a959d28edd348f335e9e",
+        "url": "https://osf.io/download/60fe51af0c4cba010bbc51ec/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-05_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-05/ses-05/imu/sub-05_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe51af3176200106382a91/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-05_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-05/ses-05/eeg/sub-05_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "d65bc532628e2e18c7d704ebd550cfe51cab19db435b9bda5ab279cf85e17216",
+        "url": "https://osf.io/download/60fe51c0c7a97601049ded15/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-05_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-05/ses-05/eeg/sub-05_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "f0042cdcfe6c448c9c2bb28f2c6a38babe457432fe24b0941a3a4a4f8b74c9b4",
+        "url": "https://osf.io/download/60fe51c331762001053806a3/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-05_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-05/ses-05/eeg/sub-05_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "9bac66928ab590cf9d01226386c2cbfe59e0f4ea4a7c48886d3224cba138b796",
+        "url": "https://osf.io/download/60fe51c30c4cba010bbc5222/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-05_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-05/ses-05/eeg/sub-05_ses-05_task-SSVEP_events.tsv",
+        "sha256": "a043f58548d40395de0a6c93cc316614ed6bd7624c7c5a515404dc987bf0df23",
+        "url": "https://osf.io/download/60fe51cd0c4cba010bbc5241/"
+      },
+      {
+        "name": "sub-05_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-05_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-05/ses-05/eeg/sub-05_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "746925b1b1cddc187effb252562422b295d4da0e7424e84ce77194465f71ebf8",
+        "url": "https://osf.io/download/60fe51ce317620010a380766/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-06",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-06_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-06_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-06/ses-05/eeg/sub-06_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "f9581e20aa1851191fbab4a461cfb7056e81c6317d4d5857f34f29908c9488ec",
+        "url": "https://osf.io/download/60fe516ac7a97601039dd93d/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-06_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-06/ses-05/eeg/sub-06_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "3bd493e32b8ebb5c5740b7a9690679698278cfc4e125e867580627b2211304ea",
+        "url": "https://osf.io/download/60fe516b317620010a380690/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-06_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-06/ses-05/eeg/sub-06_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "878f6fa6622d1f69002008a7d87cd3519e2f78c2d80966a3ea2f19c78dacc82a",
+        "url": "https://osf.io/download/60fe516d0c4cba0106bc838d/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-06_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-06/ses-05/eeg/sub-06_ses-05_task-SSVEP_events.tsv",
+        "sha256": "6348df573eac1089d4872c5ff7d1b99017abc2551e59f0bfa4e67f3a6034d544",
+        "url": "https://osf.io/download/60fe51770c4cba010cbc51a6/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-06_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-06/ses-05/eeg/sub-06_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "11b3eea3dea212b8f82519d3c93f05c7f013f9133d203b291903b5595b6a7045",
+        "url": "https://osf.io/download/60fe5177c7a97601039dd95b/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-06_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-06/ses-05/imu/sub-06_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "d008c5866f4ca000d53005191779047756464266194ce4063b95a61465b0a899",
+        "url": "https://osf.io/download/60fe517ec7a97600ff9ddbf3/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-06_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-06/ses-05/imu/sub-06_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "f8f3ca54e91d6a4500cfe1c3633f90deb0f1dca8621599ddf14907131b995a55",
+        "url": "https://osf.io/download/60fe517f0c4cba0107bca234/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-06_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-06/ses-05/imu/sub-06_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe51800c4cba010bbc518f/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-06_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-06/ses-05/imu/sub-06_ses-05_task-SSVEP_imu.dat",
+        "sha256": "435423f4da4b2131edeac2c2bef6768f7147d293414407309f91775bc23a6037",
+        "url": "https://osf.io/download/60fe5181c7a97601039dd96d/"
+      },
+      {
+        "name": "sub-06_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-06_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-06/ses-05/imu/sub-06_ses-05_task-SSVEP_events.tsv",
+        "sha256": "fa033345506c44ce3957307e93ebda84762f336595538b0305c9debf5d5f908e",
+        "url": "https://osf.io/download/60fe5181c7a97601049dec4c/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-07",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-07_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-07_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-07/ses-05/eeg/sub-07_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "cb6a630d2bb3c97098e41f6f0fc72a8926d60b0e897bbeacc89097c5b1803ed9",
+        "url": "https://osf.io/download/60fe6618317620011537e5e6/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-07_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-07/ses-05/eeg/sub-07_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "1836e2b4e68ced2ea875dc90fa024ec25ee307cda62355b9360a0ac91a436bb9",
+        "url": "https://osf.io/download/60fe661ac7a976010d9db8a8/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-07_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-07/ses-05/eeg/sub-07_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "dd09be551aeaaa2633382d0df0d25f8c06191b15b9dd36aff98043d16cb5b688",
+        "url": "https://osf.io/download/60fe661e317620011537e603/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-07_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-07/ses-05/eeg/sub-07_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "287c8d67549870e959a8646748085e2b448913d079e4c696937f4dc2eeb7a6bb",
+        "url": "https://osf.io/download/60fe66270c4cba0115bc6e2b/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-07_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-07/ses-05/eeg/sub-07_ses-05_task-SSVEP_events.tsv",
+        "sha256": "2f222d22b610cbc15db32e755120a8ca5383ea708831bf39397a50d1697421a2",
+        "url": "https://osf.io/download/60fe6629317620011537e61e/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-07_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-07/ses-05/imu/sub-07_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "d4b9f1bd2d2f7cd12f508b9948bedfe92313e451ed6992286b4b1c0e1ed024ba",
+        "url": "https://osf.io/download/60fe6630c7a97601129dd061/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-07_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-07/ses-05/imu/sub-07_ses-05_task-SSVEP_imu.dat",
+        "sha256": "622225333c8fae79e4173fab910ea5fe2e2035ee91027eb9630a0817dc4bfbaf",
+        "url": "https://osf.io/download/60fe66310c4cba0115bc6e55/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-07_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-07/ses-05/imu/sub-07_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "e21addc9391a0e4e2c14615caae1d5bad9dc2d613856d09ddbf34c7e918ba2c1",
+        "url": "https://osf.io/download/60fe6631c7a97601129dd06c/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-07_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-07/ses-05/imu/sub-07_ses-05_task-SSVEP_events.tsv",
+        "sha256": "fc8f734a3ae234ed32e3fc8f6a72df16d9ddbe2cdb6dcaed5e9b922da08d5b22",
+        "url": "https://osf.io/download/60fe6633317620011537e635/"
+      },
+      {
+        "name": "sub-07_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-07_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-07/ses-05/imu/sub-07_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe6633c7a97601129dd074/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-08",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-08_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-08_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-08/ses-05/imu/sub-08_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "848b44570d340b775f0e15038e0487efa57096f269114574fa717781ddac1bcf",
+        "url": "https://osf.io/download/60fe4e97317620010a37fd9b/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-08_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-08/ses-05/imu/sub-08_ses-05_task-SSVEP_events.tsv",
+        "sha256": "b48741b212b489977bc0aa1880fae955f8e7a12c6b772222f7aff40ec52b6007",
+        "url": "https://osf.io/download/60fe4e970c4cba0106bc7a43/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-08_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-08/ses-05/imu/sub-08_ses-05_task-SSVEP_imu.dat",
+        "sha256": "6be06249d55514615c81d2e780704e49e0320065145e85b370baef847fd9914f",
+        "url": "https://osf.io/download/60fe4e973176200106382598/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-08_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-08/ses-05/imu/sub-08_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "6adbeeb8f08d4f0da54e4b0713a83d5af3beed06a4554f4f094c482aaf2e7376",
+        "url": "https://osf.io/download/60fe4e97c7a97601049ddeee/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-08_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-08/ses-05/imu/sub-08_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe4e980c4cba0107bc93b0/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-08_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-08/ses-05/eeg/sub-08_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "41073b052ed8d48742ba138c8c6ec30958ee832731993d28f1324fd0efa2af7e",
+        "url": "https://osf.io/download/60fe4ea931762001063825b3/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-08_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-08/ses-05/eeg/sub-08_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "0886b36cbe49a2830ac977399228539f4b4ef5fafe3d72e409b4308bc521c04c",
+        "url": "https://osf.io/download/60fe4ea9c7a97600ff9dd6ba/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-08_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-08/ses-05/eeg/sub-08_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "bcd81d9c5b5eac8d2af1f14ed493148965ac370e7bfa21c3f483c441998ae352",
+        "url": "https://osf.io/download/60fe4eac0c4cba0107bc9407/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-08_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-08/ses-05/eeg/sub-08_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "c21a3ba9759c5710fab3574d58ef601e13df7557425990cc6c5b3fb5465614e4",
+        "url": "https://osf.io/download/60fe4eb60c4cba00febc84a2/"
+      },
+      {
+        "name": "sub-08_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-08_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-08/ses-05/eeg/sub-08_ses-05_task-SSVEP_events.tsv",
+        "sha256": "8907a09bde1ee027be15a710b0844bdbe68c509fbc6a2ed0be3a15869cdb6b9a",
+        "url": "https://osf.io/download/60fe4eb7317620010a37fde2/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-09",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-09_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-09_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-09/ses-05/eeg/sub-09_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "8467ac420c30c2c84e0d04d6f97ba1a582d5369b3155a2c32d3a59448ba765c3",
+        "url": "https://osf.io/download/60fe504bc7a97600ff9dd8d8/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-09_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-09/ses-05/eeg/sub-09_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "abc67d5c656d09ef780b48cdcf192d5a096799e27832153eb73a174f732c6833",
+        "url": "https://osf.io/download/60fe504b317620010b381d6f/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-09_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-09/ses-05/eeg/sub-09_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "a7068e26db175f3cd3a56d45ae14a307195f39f5ec78aba126537560efa10023",
+        "url": "https://osf.io/download/60fe504ec7a97600ff9dd8e0/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-09_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-09/ses-05/eeg/sub-09_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "531ab654bbf9f0e44cd93f2f7a082f7976511bcd15670fb023645072a1a40b62",
+        "url": "https://osf.io/download/60fe5059317620010a380179/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-09_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-09/ses-05/eeg/sub-09_ses-05_task-SSVEP_events.tsv",
+        "sha256": "98365b43e00637a70a4de79ccff912c621cd22b265f6770b3505149292bf7965",
+        "url": "https://osf.io/download/60fe5059c7a97601039dd3de/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-09_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-09/ses-05/imu/sub-09_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "9c8d0ef64775ca156ca1266670df406e4ecd48fa124230c2abe05d8937cb38db",
+        "url": "https://osf.io/download/60fe50600c4cba00febc8595/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-09_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-09/ses-05/imu/sub-09_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "8e84442493a8da8f83e583e0a88cc91fe2df08572ae94465d03b3e302cbf85cd",
+        "url": "https://osf.io/download/60fe50620c4cba0107bc9a1e/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-09_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-09/ses-05/imu/sub-09_ses-05_task-SSVEP_imu.dat",
+        "sha256": "397c484ba329b4de09a07b69b9f536f59daa8680b4e3a8b1b791dbff87f9a090",
+        "url": "https://osf.io/download/60fe50630c4cba0107bc9a2a/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-09_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-09/ses-05/imu/sub-09_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe50633176200105380547/"
+      },
+      {
+        "name": "sub-09_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-09_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-09/ses-05/imu/sub-09_ses-05_task-SSVEP_events.tsv",
+        "sha256": "6e247625d0b38ccaa2117575718c325bafedf41747de65b6e63cae2b162a441a",
+        "url": "https://osf.io/download/60fe5063c7a97601049de51f/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-10",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-10_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-10_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-10/ses-05/eeg/sub-10_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "f768a9c10f506e571eb6bc3e56084724ec3d26503bc26e564080a2460c07a279",
+        "url": "https://osf.io/download/60fe4f590c4cba0107bc9642/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-10_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-10/ses-05/eeg/sub-10_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "becf9aa870794bb2b233a479cc9b87336933eaba7329e24b37c3de0377d7d090",
+        "url": "https://osf.io/download/60fe4f5c0c4cba0107bc964d/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-10_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-10/ses-05/eeg/sub-10_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "a7fcba67e81c4f01d318e91d8a5ed4d708a80d00c43c8d5e7ef2f4530d8f7b49",
+        "url": "https://osf.io/download/60fe4f5c0c4cba0106bc7bef/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-10_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-10/ses-05/eeg/sub-10_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "18ef6b7e89cd07293d447b0ef074c3b63bf0215019942e3e17ac880ea8929a81",
+        "url": "https://osf.io/download/60fe4f663176200106382674/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-10_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-10/ses-05/eeg/sub-10_ses-05_task-SSVEP_events.tsv",
+        "sha256": "9d410a3b52e1aec186a24881f66e7ecb48bf3ebe015b31fe13ec5eda554c5ac1",
+        "url": "https://osf.io/download/60fe4f673176200106382678/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-10_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-10/ses-05/imu/sub-10_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "893a6b74d3ebcb0f1039bfe930146a95bd012a35a8e3673bd7e796851b546a23",
+        "url": "https://osf.io/download/60fe4f6f0c4cba0107bc96a0/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-10_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-10/ses-05/imu/sub-10_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "49a2aa700c5b6baffe75bb67828cdd2acb825ddcd5c97e42e0499d98e2ffe3a8",
+        "url": "https://osf.io/download/60fe4f6fc7a97600ff9dd7cb/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-10_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-10/ses-05/imu/sub-10_ses-05_task-SSVEP_events.tsv",
+        "sha256": "c967e404c4b8149650861425db1039ee84eea0089c080612df79fe06c4a8e078",
+        "url": "https://osf.io/download/60fe4f70c7a97601049de1c2/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-10_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-10/ses-05/imu/sub-10_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe4f71c7a97601039dd1d5/"
+      },
+      {
+        "name": "sub-10_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-10_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-10/ses-05/imu/sub-10_ses-05_task-SSVEP_imu.dat",
+        "sha256": "f34ae57aee20c174e18a3f2a8549e1f8d522343188715b07312b0b02ee540b20",
+        "url": "https://osf.io/download/60fe4f71317620010b381a89/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-11",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-11_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-11_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-11/ses-05/imu/sub-11_ses-05_task-SSVEP_imu.dat",
+        "sha256": "85732aa6ed73f57cd9ca51db8db8368b80d41105ecfeacf3a0a725240ccbd1a4",
+        "url": "https://osf.io/download/60fe65d331762001113803a9/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-11_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-11/ses-05/imu/sub-11_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "ea85d28829d6e0b9557f4861dabf81459483804e7a64220d44c1876714495778",
+        "url": "https://osf.io/download/60fe65d30c4cba0115bc6c66/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-11_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-11/ses-05/imu/sub-11_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "c591104cb92e9ff5e64c24bdfa26db96dfa4febbaadf7b2990aad3ed5db132f0",
+        "url": "https://osf.io/download/60fe65d3c7a97601129dcec4/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-11_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-11/ses-05/imu/sub-11_ses-05_task-SSVEP_events.tsv",
+        "sha256": "6a3d692f59835bc3ef214eae826be2e0dfdaec877bc6b768c23a1c73276fb465",
+        "url": "https://osf.io/download/60fe65d5317620011537e538/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-11_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-11/ses-05/imu/sub-11_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe65d5c7a97601119dc49c/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-11_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-11/ses-05/eeg/sub-11_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "81e00846690de957288a93b91a248d95bd18d3a2ccb90b874dc3b534c21ac6ad",
+        "url": "https://osf.io/download/60fe65e40c4cba0115bc6cb8/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-11_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-11/ses-05/eeg/sub-11_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "72e210eb2bdfc7aaa4c5ee477c252ae9270648f50b4d54515224b36a0424b6e0",
+        "url": "https://osf.io/download/60fe65e7317620011637edb2/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-11_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-11/ses-05/eeg/sub-11_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "1f5f541c6356443bb6175b007039d1a6a8d12a0256e8c8b217edccd9d7a7c238",
+        "url": "https://osf.io/download/60fe65ea317620011537e56f/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-11_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-11/ses-05/eeg/sub-11_ses-05_task-SSVEP_events.tsv",
+        "sha256": "62dea38332c6851bf6f70ae5beae073ece89bbd86ea3c84da1ee05b38ccce59e",
+        "url": "https://osf.io/download/60fe65f331762001113803f0/"
+      },
+      {
+        "name": "sub-11_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-11_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-11/ses-05/eeg/sub-11_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "772d15f17b4f4a983b2037c791f9de5888c36bfd61f184c4301647104b6933ab",
+        "url": "https://osf.io/download/60fe65f40c4cba0115bc6d1b/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-12",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-12_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-12_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-12/ses-05/imu/sub-12_ses-05_task-SSVEP_imu.dat",
+        "sha256": "7184971c48ec70e8cb2dafae73534a458ad3abeab7fa8a25165b9d39b04d3503",
+        "url": "https://osf.io/download/60ff5fa7c7a97601819dc393/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-12_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-12/ses-05/imu/sub-12_ses-05_task-SSVEP_events.tsv",
+        "sha256": "12300da8e638bce32846292da2e21d35fe58afce18df3e95abb8aa17537fd851",
+        "url": "https://osf.io/download/60ff5fa73176200186382143/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-12_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-12/ses-05/imu/sub-12_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "d9e0829ac7f639ba8033208985ce6b6b8b282a9e0c61cfa87e9ebf573804aef1",
+        "url": "https://osf.io/download/60ff5fa7317620017f380d79/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-12_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-12/ses-05/imu/sub-12_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "ca991c1ba8a5f9274180ce4c5debaa6dd5e676c4697771bd634cea69d402c21e",
+        "url": "https://osf.io/download/60ff5fa70c4cba0173bc98ee/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-12_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-12/ses-05/imu/sub-12_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60ff5fa8317620018038361a/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-12_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-12/ses-05/eeg/sub-12_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "1de19860ab565ad73f93052b3f0f456e6534ccddbde912adb0894e1087b206e7",
+        "url": "https://osf.io/download/60ff5fbf0c4cba0173bc9956/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-12_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-12/ses-05/eeg/sub-12_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "a5d66c64a4986c11b58e5b05213250d1697243476694f6a11132e7c287c5a44f",
+        "url": "https://osf.io/download/60ff5fbf0c4cba0173bc995b/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-12_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-12/ses-05/eeg/sub-12_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "0822fafbf15e5ef72fde23345015240397dd1e6c202d11b5c831417b056b13e1",
+        "url": "https://osf.io/download/60ff5fc40c4cba016bbc8d0c/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-12_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-12/ses-05/eeg/sub-12_ses-05_task-SSVEP_events.tsv",
+        "sha256": "ab3b730f870399e18d9760e5d8531e2257af3fff00c218cc0f5a740a189126ec",
+        "url": "https://osf.io/download/60ff5fcd31762001863821c3/"
+      },
+      {
+        "name": "sub-12_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-12_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-12/ses-05/eeg/sub-12_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "1499e6cf64d0e8e17449244933d994091b1cc73d3e3ce7be5cff8ce6562308ce",
+        "url": "https://osf.io/download/60ff5fcfc7a97601889e01fa/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-13",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-13_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-13_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-13/ses-05/eeg/sub-13_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "2ea12d3e3b37e686ffad9310635c6772c58118b60d2377cbce83d9043d994d27",
+        "url": "https://osf.io/download/60fe52c60c4cba010cbc565c/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-13_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-13/ses-05/eeg/sub-13_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "f8ded2fe02c3087c574f89ce7f43682d72a021f73f7d4f1c9939484d7c78a5c2",
+        "url": "https://osf.io/download/60fe52c80c4cba010cbc5666/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-13_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-13/ses-05/eeg/sub-13_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "ed82e27b324e56f8ef8736252597d0b7c030a83226475c5d922b807dc700c6ff",
+        "url": "https://osf.io/download/60fe52c90c4cba010cbc566b/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-13_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-13/ses-05/eeg/sub-13_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "3432172f3b1e85eff7264698fa0948cef00004aa8941e30a5a5a54bd97d897e0",
+        "url": "https://osf.io/download/60fe52d2c7a97601039ddbf9/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-13_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-13/ses-05/eeg/sub-13_ses-05_task-SSVEP_events.tsv",
+        "sha256": "460aef6c2c616f959800b4aa8a4b017fe2ca0d57258ba9e8f3a66a542db2d7d0",
+        "url": "https://osf.io/download/60fe52d2c7a97601049df046/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-13_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-13/ses-05/imu/sub-13_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "d6b99cc09c02212d2fc74c4cbc95f1eb4e500996fa298ad587c67799c6a27f2e",
+        "url": "https://osf.io/download/60fe52db317620011137d58e/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-13_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-13/ses-05/imu/sub-13_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "dce12cb703ea958298478453d456bbf81c0797ce3c2350331c61bc934a95660c",
+        "url": "https://osf.io/download/60fe52db317620010b38287a/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-13_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-13/ses-05/imu/sub-13_ses-05_task-SSVEP_imu.dat",
+        "sha256": "ed08a43002cf32fa68f912921f27a4d52f4b75ac3ee97821a645d78395498173",
+        "url": "https://osf.io/download/60fe52dc0c4cba0102bca1cc/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-13_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-13/ses-05/imu/sub-13_ses-05_task-SSVEP_events.tsv",
+        "sha256": "5af6f1d54a7b7ca7987cc9c9a8ca6eef21eac007e96ac93ecd87da0e82ed91e6",
+        "url": "https://osf.io/download/60fe52dcc7a97601039ddc0b/"
+      },
+      {
+        "name": "sub-13_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-13_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-13/ses-05/imu/sub-13_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe52dd0c4cba010bbc54a7/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-14",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-14_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-14_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-14/ses-05/imu/sub-14_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "1d932d5904304d133a6a1ca632a0cd620845aa8a1a6b9241481164bcf3752681",
+        "url": "https://osf.io/download/60fe65da0c4cba0115bc6c94/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-14_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-14/ses-05/imu/sub-14_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "b43d2bbb579b6089fc4c12d74a8970dba5982beb286ae6ee82f91c9d8863fc45",
+        "url": "https://osf.io/download/60fe65dbc7a976010e9dbd24/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-14_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-14/ses-05/imu/sub-14_ses-05_task-SSVEP_imu.dat",
+        "sha256": "4e25abc0f21797d7203f6507887dd5af73a4874cef2e8a9b8107d13161bff4f9",
+        "url": "https://osf.io/download/60fe65db0c4cba0114bc62d4/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-14_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-14/ses-05/imu/sub-14_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe65dcc7a97601129dceee/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-14_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-14/ses-05/imu/sub-14_ses-05_task-SSVEP_events.tsv",
+        "sha256": "6a125cdcd63a0d16f03a24d7ea2a8fb3292195371521250237989b53df133606",
+        "url": "https://osf.io/download/60fe65dc317620011637ed74/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-14_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-14/ses-05/eeg/sub-14_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "10bbace219fc89841cb9219eb45c44dddab2ce7329ac6077cd3d9d846689b877",
+        "url": "https://osf.io/download/60fe65f0317620011037ef5a/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-14_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-14/ses-05/eeg/sub-14_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "3b70c8f2b84a6a1c74d8d15cc646f1b9f5da88fa45624a5b55d6e4576b6f070e",
+        "url": "https://osf.io/download/60fe65f0317620011037ef5e/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-14_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-14/ses-05/eeg/sub-14_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "d729c98da655f4d88ec2070c955b778af15c837135013a011a1a415746b60415",
+        "url": "https://osf.io/download/60fe65f10c4cba0114bc632a/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-14_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-14/ses-05/eeg/sub-14_ses-05_task-SSVEP_events.tsv",
+        "sha256": "67b460283de7ff428dd588ccc80279a7081ee0f52c2b010460d36fb8cfaf1612",
+        "url": "https://osf.io/download/60fe65fbc7a97601119dc510/"
+      },
+      {
+        "name": "sub-14_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-14_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-14/ses-05/eeg/sub-14_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "a3cace701da3630e6da3e8346e94deb802844742a05b0e2405c0f046176e5455",
+        "url": "https://osf.io/download/60fe65fb317620011537e5a4/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-15",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-15_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-15_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-15/ses-05/imu/sub-15_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "19cb865c90f3b680777d7185c7fadd2544576787d4586336a8b541de9e5954c5",
+        "url": "https://osf.io/download/60fe4a320c4cba0107bc839a/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-15_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-15/ses-05/imu/sub-15_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "1cd51694de7d96622baa040930d3b25c8ddb61309351f1764eff1d6b1ecb57fa",
+        "url": "https://osf.io/download/60fe4a33c7a97600fe9dc5d1/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-15_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-15/ses-05/imu/sub-15_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe4a340c4cba00febc8222/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-15_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-15/ses-05/imu/sub-15_ses-05_task-SSVEP_imu.dat",
+        "sha256": "be9ca452085549fa1d507b589f1a05e5ebe01ead9a38d154c594382ebb1eab91",
+        "url": "https://osf.io/download/60fe4a34c7a97601039dc6b5/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-15_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-15/ses-05/imu/sub-15_ses-05_task-SSVEP_events.tsv",
+        "sha256": "e8e4ed5f0c2ac86785844fb488c28c74c6b7dcfbb2af664861a95e6ba467a134",
+        "url": "https://osf.io/download/60fe4a350c4cba0107bc839f/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-15_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-15/ses-05/eeg/sub-15_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "d2f4ae323c251b8df4b2a045e139dce777922db6673270371dff0ea430d35513",
+        "url": "https://osf.io/download/60fe4a47c7a97601039dc6da/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-15_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-15/ses-05/eeg/sub-15_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "07d1b9fa7cdbcd569a26f3db07e473818bfc0d1b9f733f75e456cacee6deee6d",
+        "url": "https://osf.io/download/60fe4a48317620010b3807e2/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-15_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-15/ses-05/eeg/sub-15_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "8b3769212ebe5dd3d4310c8059bdf147182aaf1ced75e4dad39a524e00d15b23",
+        "url": "https://osf.io/download/60fe4a490c4cba0107bc83d5/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-15_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-15/ses-05/eeg/sub-15_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "71400bced6e7e7f905ebad5f2e3fbfb9f1bf3d7466f68a5e01fe5a25a9f6e65b",
+        "url": "https://osf.io/download/60fe4a540c4cba0102bc9723/"
+      },
+      {
+        "name": "sub-15_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-15_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-15/ses-05/eeg/sub-15_ses-05_task-SSVEP_events.tsv",
+        "sha256": "543640486aa54b63a8d73b5747c1567bacc7c8a01559662268804b54fe1811d1",
+        "url": "https://osf.io/download/60fe4a56c7a97601039dc6fa/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-16",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-17",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-18",
+    "session": "ses-05",
+    "files": [
+      {
+        "name": "sub-18_ses-05_task-SSVEP_imu.vhdr",
+        "local": "imu_sub-18_ses-05_task-SSVEP_imu.vhdr",
+        "path": "/sourcedata/sub-18/ses-05/imu/sub-18_ses-05_task-SSVEP_imu.vhdr",
+        "sha256": "d998d7634c9cd39e248d10ae8cd007b7648ed248b47469928f29bad05076298c",
+        "url": "https://osf.io/download/60fe4e0ac7a97601049ddd0a/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_imu.vmrk",
+        "local": "imu_sub-18_ses-05_task-SSVEP_imu.vmrk",
+        "path": "/sourcedata/sub-18/ses-05/imu/sub-18_ses-05_task-SSVEP_imu.vmrk",
+        "sha256": "2f071d2c4eb080b4714deef742011093e9a4c640c87f9328d69163d97487950b",
+        "url": "https://osf.io/download/60fe4e0b0c4cba00febc845d/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_channels.tsv",
+        "local": "imu_sub-18_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-18/ses-05/imu/sub-18_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "4408d3fb231afa1b1d49696478c438ce5950f111ef1d434290592301434ad294",
+        "url": "https://osf.io/download/60fe4e0d0c4cba0106bc792e/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_events.tsv",
+        "local": "imu_sub-18_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-18/ses-05/imu/sub-18_ses-05_task-SSVEP_events.tsv",
+        "sha256": "93efb1085e9c3d3a48f371bb5c02fa0834e7f30724b4a7c68ba40eee6c898c74",
+        "url": "https://osf.io/download/60fe4e0e0c4cba0106bc7934/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_imu.dat",
+        "local": "imu_sub-18_ses-05_task-SSVEP_imu.dat",
+        "path": "/sourcedata/sub-18/ses-05/imu/sub-18_ses-05_task-SSVEP_imu.dat",
+        "sha256": "e9453b3c40c97e625425091a099b7024ff7c5412a6b2b42d8815eba837649236",
+        "url": "https://osf.io/download/60fe4e0e31762001063824f5/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_eeg.vhdr",
+        "local": "eeg_sub-18_ses-05_task-SSVEP_eeg.vhdr",
+        "path": "/sourcedata/sub-18/ses-05/eeg/sub-18_ses-05_task-SSVEP_eeg.vhdr",
+        "sha256": "88af7789f80074891761bd4078ade3efd87a6d73e5cbfcc6b070f46e0c3fcd33",
+        "url": "https://osf.io/download/60fe4e15317620010a37fc1f/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_eeg.vmrk",
+        "local": "eeg_sub-18_ses-05_task-SSVEP_eeg.vmrk",
+        "path": "/sourcedata/sub-18/ses-05/eeg/sub-18_ses-05_task-SSVEP_eeg.vmrk",
+        "sha256": "c2a18dbaf694b88e4a4c9f0ac85e0e3e43e8a627c31c0cc07e003108640a3c26",
+        "url": "https://osf.io/download/60fe4e17317620010538041a/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_channels.tsv",
+        "local": "eeg_sub-18_ses-05_task-SSVEP_channels.tsv",
+        "path": "/sourcedata/sub-18/ses-05/eeg/sub-18_ses-05_task-SSVEP_channels.tsv",
+        "sha256": "746925b1b1cddc187effb252562422b295d4da0e7424e84ce77194465f71ebf8",
+        "url": "https://osf.io/download/60fe4e180c4cba0106bc7952/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_eeg.eeg",
+        "local": "eeg_sub-18_ses-05_task-SSVEP_eeg.eeg",
+        "path": "/sourcedata/sub-18/ses-05/eeg/sub-18_ses-05_task-SSVEP_eeg.eeg",
+        "sha256": "9bac66928ab590cf9d01226386c2cbfe59e0f4ea4a7c48886d3224cba138b796",
+        "url": "https://osf.io/download/60fe4e18317620010a37fc2a/"
+      },
+      {
+        "name": "sub-18_ses-05_task-SSVEP_events.tsv",
+        "local": "eeg_sub-18_ses-05_task-SSVEP_events.tsv",
+        "path": "/sourcedata/sub-18/ses-05/eeg/sub-18_ses-05_task-SSVEP_events.tsv",
+        "sha256": "a043f58548d40395de0a6c93cc316614ed6bd7624c7c5a515404dc987bf0df23",
+        "url": "https://osf.io/download/60fe4e19c7a97600fe9dc825/"
+      }
+    ]
+  },
+  {
+    "subject": "sub-19",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-20",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-21",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-22",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-23",
+    "session": "ses-05",
+    "files": []
+  },
+  {
+    "subject": "sub-24",
+    "session": "ses-05",
+    "files": []
+  }
+]

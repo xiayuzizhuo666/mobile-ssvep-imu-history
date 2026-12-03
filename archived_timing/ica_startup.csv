@@ -1,0 +1,5 @@
+session,subject,prefix_s,fit_ms,converged,ready_ms_from_first_stimulus,scheduled_windows,packets_due_before_ready
+ses-02,sub-01,64.792,449.7126,True,65241.7126,260,0
+ses-03,sub-01,64.778,11644.8067,False,76422.8067,260,5
+ses-04,sub-01,64.782,11219.1104,False,76001.1104,260,5
+ses-05,sub-01,64.778,15486.8554,False,80264.8554,260,8

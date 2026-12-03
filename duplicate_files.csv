@@ -1,0 +1,9 @@
+subject,session,file,sha256,url
+sub-05,ses-05,imu_sub-05_ses-05_task-SSVEP_imu.dat,e9453b3c40c97e625425091a099b7024ff7c5412a6b2b42d8815eba837649236,https://osf.io/download/60fe51ab0c4cba00febc8741/
+sub-05,ses-05,imu_sub-05_ses-05_task-SSVEP_events.tsv,93efb1085e9c3d3a48f371bb5c02fa0834e7f30724b4a7c68ba40eee6c898c74,https://osf.io/download/60fe51afc7a97601039dd9d7/
+sub-05,ses-05,eeg_sub-05_ses-05_task-SSVEP_eeg.eeg,9bac66928ab590cf9d01226386c2cbfe59e0f4ea4a7c48886d3224cba138b796,https://osf.io/download/60fe51c30c4cba010bbc5222/
+sub-05,ses-05,eeg_sub-05_ses-05_task-SSVEP_events.tsv,a043f58548d40395de0a6c93cc316614ed6bd7624c7c5a515404dc987bf0df23,https://osf.io/download/60fe51cd0c4cba010bbc5241/
+sub-18,ses-05,imu_sub-18_ses-05_task-SSVEP_events.tsv,93efb1085e9c3d3a48f371bb5c02fa0834e7f30724b4a7c68ba40eee6c898c74,https://osf.io/download/60fe4e0e0c4cba0106bc7934/
+sub-18,ses-05,imu_sub-18_ses-05_task-SSVEP_imu.dat,e9453b3c40c97e625425091a099b7024ff7c5412a6b2b42d8815eba837649236,https://osf.io/download/60fe4e0e31762001063824f5/
+sub-18,ses-05,eeg_sub-18_ses-05_task-SSVEP_eeg.eeg,9bac66928ab590cf9d01226386c2cbfe59e0f4ea4a7c48886d3224cba138b796,https://osf.io/download/60fe4e18317620010a37fc2a/
+sub-18,ses-05,eeg_sub-18_ses-05_task-SSVEP_events.tsv,a043f58548d40395de0a6c93cc316614ed6bd7624c7c5a515404dc987bf0df23,https://osf.io/download/60fe4e19c7a97600fe9dc825/

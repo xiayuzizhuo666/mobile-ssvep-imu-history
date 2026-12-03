@@ -1,0 +1,19 @@
+{
+  "subject": "sub-15",
+  "trial_counts": {
+    "11": 20,
+    "12": 20,
+    "13": 20
+  },
+  "windows": 300,
+  "bad_scalp": [
+    "Fz"
+  ],
+  "bad_head_imu": [],
+  "pre_alignment_max_skew_ms": 17.12499999996453,
+  "rls_direct_relative_errors": [
+    3.9986627853035225e-10,
+    5.80250274221029e-13,
+    4.5469425065390044e-13
+  ]
+}

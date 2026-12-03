@@ -1,0 +1,19 @@
+{
+  "subject": "sub-14",
+  "trial_counts": {
+    "11": 17,
+    "12": 17,
+    "13": 13
+  },
+  "windows": 235,
+  "bad_scalp": [
+    "CP2"
+  ],
+  "bad_head_imu": [],
+  "pre_alignment_max_skew_ms": 13.31249999999784,
+  "rls_direct_relative_errors": [
+    1.1584629645761374e-10,
+    5.994286331928717e-13,
+    2.505989590656144e-12
+  ]
+}

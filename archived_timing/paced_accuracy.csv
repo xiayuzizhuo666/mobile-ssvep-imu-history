@@ -1,0 +1,6 @@
+session,method,n,correct,accuracy_pct
+ses-05,fbcca,10,10,100.0
+ses-05,bp,10,10,100.0
+ses-05,fastica,10,9,90.0
+ses-05,ols,10,10,100.0
+ses-05,rls,10,9,90.0
